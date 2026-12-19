@@ -1,14 +1,49 @@
-# Python-generated files
+# Python
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+*.py[cod]
+*.pyo
+*.pyd
+.Python
 
 # Virtual environments
-.venv
+.venv/
+venv/
+env/
+
+# uv
+.uv/
 
 # Temp uploaded/captured images
 tmp/
+!tmp/.gitkeep
 *.tmp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Test output
+.coverage
+htmlcov/
+.pytest_cache/
